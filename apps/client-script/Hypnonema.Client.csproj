@@ -23,7 +23,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="CitizenFX.Core.Client"
-		                  Version="1.0.26803"
+		                  Version="1.0.38784"
 		                  ExcludeAssets="runtime"
 		                  PrivateAssets="all" />
 	
